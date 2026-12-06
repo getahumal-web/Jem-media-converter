@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#090d18"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="arrowTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="arrowBot" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- App Background -->
+  <rect width="512" height="512" rx="116" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle Inner Glass Border -->
+  <rect x="16" y="16" width="480" height="480" rx="102" fill="none" stroke="url(#ringGrad)" stroke-width="6" stroke-opacity="0.45"/>
+
+  <!-- Ambient Glow Circle -->
+  <circle cx="256" cy="256" r="145" fill="url(#ringGrad)" opacity="0.14"/>
+
+  <!-- Circular Conversion Arrows -->
+  <g filter="url(#glow)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Top Arc -->
+    <path d="M 142 224 A 120 120 0 0 1 356 176" stroke="url(#arrowTop)" stroke-width="26"/>
+    <path d="M 326 146 L 368 182 L 320 198" stroke="url(#arrowTop)" stroke-width="26"/>
+
+    <!-- Bottom Arc -->
+    <path d="M 370 288 A 120 120 0 0 1 156 336" stroke="url(#arrowBot)" stroke-width="26"/>
+    <path d="M 186 366 L 144 330 L 192 314" stroke="url(#arrowBot)" stroke-width="26"/>
+  </g>
+
+  <!-- Center Audio Wave + Play Fusion Emblem -->
+  <g fill="#ffffff">
+    <!-- Left Audio Bars -->
+    <rect x="196" y="232" width="16" height="48" rx="8" opacity="0.85"/>
+    <rect x="224" y="206" width="16" height="100" rx="8"/>
+    <!-- Right Play Triangle -->
+    <path d="M 256 206 C 256 198 265 193 272 198 L 326 248 C 331 252 331 260 326 264 L 272 314 C 265 319 256 314 256 306 Z"/>
+  </g>
+</svg>
